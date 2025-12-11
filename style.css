@@ -1,0 +1,24 @@
+#parent{
+    background-color: blueviolet;
+    color:rgb(232, 225, 8);
+    margin-top: 20%;
+    margin-left: 20%;
+
+    
+
+}
+body{
+    background-color: blueviolet;
+}
+h1{
+    font-size: 60px;
+}
+button
+{
+    color: blueviolet;
+    border-radius: 20px;
+    background-color: rgb(197, 205, 185);
+    border-width: 0cm;
+    margin-left: 5%;
+    font-size: 20px;
+}
